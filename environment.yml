@@ -1,0 +1,12 @@
+name: airbnb-project
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - jupyter
+  - dvc
+  - pandas
+  - matplotlib
+  - numpy
+  - seaborn
+prefix: C:\Users\IlianaPetrova\.conda\envs\airbnb-project
